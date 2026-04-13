@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=Ocasional
+comment1.params=
+comment1.target=int\ getMesesContrato()
+comment2.params=
+comment2.target=double\ getSalarioMes()
+comment3.params=
+comment3.target=java.lang.String\ getModalidad()
+comment4.params=mesesContrato
+comment4.target=void\ setMesesContrato(int)
+comment5.params=salarioMes
+comment5.target=void\ setSalarioMes(double)
+comment6.params=modalidad
+comment6.target=void\ setModalidad(java.lang.String)
+comment7.params=
+comment7.target=double\ calcularSalario()
+numComments=8

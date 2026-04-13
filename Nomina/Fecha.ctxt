@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=Fecha
+comment1.params=
+comment1.target=int\ getDia()
+comment2.params=
+comment2.target=int\ getMes()
+comment3.params=
+comment3.target=int\ getYear()
+comment4.params=dia
+comment4.target=void\ setDia(int)
+comment5.params=mes
+comment5.target=void\ setMes(int)
+comment6.params=year
+comment6.target=void\ setYear(int)
+numComments=7

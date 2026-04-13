@@ -1,0 +1,27 @@
+#BlueJ class context
+comment0.target=Empleado
+comment1.params=
+comment1.target=java.lang.String\ getNip()
+comment10.params=direccion
+comment10.target=void\ setDireccion(java.lang.String)
+comment11.params=email
+comment11.target=void\ setEmail(java.lang.String)
+comment12.params=fechaVinculacion
+comment12.target=void\ setFechaVinculacion(Fecha)
+comment2.params=
+comment2.target=java.lang.String\ getCodigo()
+comment3.params=
+comment3.target=java.lang.String\ getNombre()
+comment4.params=
+comment4.target=java.lang.String\ getDireccion()
+comment5.params=
+comment5.target=java.lang.String\ getEmail()
+comment6.params=
+comment6.target=Fecha\ getFechaVinculacion()
+comment7.params=nip
+comment7.target=void\ setNip(java.lang.String)
+comment8.params=codigo
+comment8.target=void\ setCodigo(java.lang.String)
+comment9.params=nombre
+comment9.target=void\ setNombre(java.lang.String)
+numComments=13
