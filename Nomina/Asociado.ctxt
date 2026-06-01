@@ -1,9 +1,0 @@
-#BlueJ class context
-comment0.target=Asociado
-comment1.params=
-comment1.target=double\ getSalarioBase()
-comment2.params=salarioBase
-comment2.target=void\ setSalarioBase(double)
-comment3.params=
-comment3.target=int\ calcularAntiguedad()
-numComments=4
